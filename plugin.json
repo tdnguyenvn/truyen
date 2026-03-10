@@ -5,13 +5,13 @@
   },
   "data": [
     {
-      "name": "Truyen Free",
+      "name": "Truyen Viet Online",
       "author": "vBook",
-      "path": "https://raw.githubusercontent.com/tdnguyenvn/truyen/refs/heads/main/plugin.json",
+      "path": "https://raw.githubusercontent.com/tdnguyenvn/truyen/refs/heads/main/plugin.zip",
       "version": 01,
-      "source": "https://truyenfree.org/",
+      "source": "https://truyenvietonline.com/",
       "icon": "https://raw.githubusercontent.com/tdnguyenvn/truyen/refs/heads/main/icon.png",
-      "description": "Đọc truyện trên trang truyenfree.org",
+      "description": "Đọc truyện trên trang Truyevietonline.com",
       "type": "novel",
       "locale": "vi_VN"
     }
