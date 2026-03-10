@@ -1,0 +1,19 @@
+{
+  "metadata": {
+    "author": "vBook",
+    "description": ""
+  },
+  "data": [
+    {
+      "name": "Truyen Free",
+      "author": "vBook",
+      "path": "https://raw.githubusercontent.com/tdnguyenvn/vbook-extensions/master/plugin.zip",
+      "version": 01,
+      "source": "https://truyenfree.org/",
+      "icon": "https://raw.githubusercontent.com/tdnguyenvn/vbook-extensions/master/icon.png",
+      "description": "Đọc truyện trên trang truyenfree.org",
+      "type": "novel",
+      "locale": "vi_VN"
+    }
+  ]
+}
